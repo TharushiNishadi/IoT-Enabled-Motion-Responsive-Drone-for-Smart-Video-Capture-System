@@ -1,0 +1,861 @@
+[
+  {
+    "id": 1,
+    "timestamp": "2026-03-10T07:29:46.261087",
+    "label": "person",
+    "confidence": 0.945,
+    "category": "human",
+    "video_path": "",
+    "motion_score": 0.0
+  },
+  {
+    "id": 2,
+    "timestamp": "2026-03-10T07:29:54.356969",
+    "label": "person",
+    "confidence": 0.949,
+    "category": "human",
+    "video_path": "",
+    "motion_score": 0.0
+  },
+  {
+    "id": 3,
+    "timestamp": "2026-03-10T07:30:02.405160",
+    "label": "person",
+    "confidence": 0.908,
+    "category": "human",
+    "video_path": "",
+    "motion_score": 0.0
+  },
+  {
+    "id": 4,
+    "timestamp": "2026-03-10T15:35:38.370306",
+    "label": "person",
+    "confidence": 0.277,
+    "category": "human",
+    "video_path": "event_person_20260310_153538.avi"
+  },
+  {
+    "id": 5,
+    "timestamp": "2026-03-10T15:37:00.696567",
+    "label": "person",
+    "confidence": 0.255,
+    "category": "human",
+    "video_path": "event_person_20260310_153700.avi"
+  },
+  {
+    "id": 6,
+    "timestamp": "2026-03-10T15:37:09.229543",
+    "label": "person",
+    "confidence": 0.252,
+    "category": "human",
+    "video_path": "event_person_20260310_153700.avi"
+  },
+  {
+    "id": 7,
+    "timestamp": "2026-03-10T15:37:17.883466",
+    "label": "person",
+    "confidence": 0.428,
+    "category": "human",
+    "video_path": "event_person_20260310_153717.avi"
+  },
+  {
+    "id": 8,
+    "timestamp": "2026-03-10T15:37:26.182456",
+    "label": "person",
+    "confidence": 0.284,
+    "category": "human",
+    "video_path": "event_person_20260310_153717.avi"
+  },
+  {
+    "id": 9,
+    "timestamp": "2026-03-10T15:37:34.251101",
+    "label": "person",
+    "confidence": 0.44,
+    "category": "human",
+    "video_path": "event_person_20260310_153717.avi"
+  },
+  {
+    "id": 10,
+    "timestamp": "2026-03-10T15:37:43.481599",
+    "label": "person",
+    "confidence": 0.338,
+    "category": "human",
+    "video_path": "event_person_20260310_153717.avi"
+  },
+  {
+    "id": 11,
+    "timestamp": "2026-03-10T15:37:51.763659",
+    "label": "person",
+    "confidence": 0.327,
+    "category": "human",
+    "video_path": "event_person_20260310_153717.avi"
+  },
+  {
+    "id": 12,
+    "timestamp": "2026-03-10T15:38:00.092031",
+    "label": "person",
+    "confidence": 0.28,
+    "category": "human",
+    "video_path": "event_person_20260310_153717.avi"
+  },
+  {
+    "id": 13,
+    "timestamp": "2026-03-10T15:38:11.346906",
+    "label": "person",
+    "confidence": 0.252,
+    "category": "human",
+    "video_path": "event_person_20260310_153811.avi"
+  },
+  {
+    "id": 14,
+    "timestamp": "2026-03-10T15:38:20.382329",
+    "label": "person",
+    "confidence": 0.268,
+    "category": "human",
+    "video_path": "event_person_20260310_153820.avi"
+  },
+  {
+    "id": 15,
+    "timestamp": "2026-03-10T15:38:31.308659",
+    "label": "person",
+    "confidence": 0.272,
+    "category": "human",
+    "video_path": "event_person_20260310_153831.avi"
+  },
+  {
+    "id": 16,
+    "timestamp": "2026-03-10T15:38:39.452570",
+    "label": "person",
+    "confidence": 0.357,
+    "category": "human",
+    "video_path": "event_person_20260310_153839.avi"
+  },
+  {
+    "id": 17,
+    "timestamp": "2026-03-10T15:38:48.400393",
+    "label": "person",
+    "confidence": 0.297,
+    "category": "human",
+    "video_path": "event_person_20260310_153846.avi"
+  },
+  {
+    "id": 18,
+    "timestamp": "2026-03-10T15:38:59.099067",
+    "label": "person",
+    "confidence": 0.265,
+    "category": "human",
+    "video_path": "event_person_20260310_153859.avi"
+  },
+  {
+    "id": 19,
+    "timestamp": "2026-03-10T15:39:08.691710",
+    "label": "person",
+    "confidence": 0.382,
+    "category": "human",
+    "video_path": "event_person_20260310_153904.avi"
+  },
+  {
+    "id": 20,
+    "timestamp": "2026-03-10T15:39:17.451024",
+    "label": "person",
+    "confidence": 0.324,
+    "category": "human",
+    "video_path": "event_person_20260310_153904.avi"
+  },
+  {
+    "id": 21,
+    "timestamp": "2026-03-10T15:39:26.248917",
+    "label": "person",
+    "confidence": 0.663,
+    "category": "human",
+    "video_path": "event_person_20260310_153904.avi"
+  },
+  {
+    "id": 22,
+    "timestamp": "2026-03-10T15:39:34.411020",
+    "label": "person",
+    "confidence": 0.286,
+    "category": "human",
+    "video_path": "event_person_20260310_153904.avi"
+  },
+  {
+    "id": 23,
+    "timestamp": "2026-03-10T15:39:43.692084",
+    "label": "person",
+    "confidence": 0.317,
+    "category": "human",
+    "video_path": "event_person_20260310_153904.avi"
+  },
+  {
+    "id": 24,
+    "timestamp": "2026-03-10T15:39:51.859206",
+    "label": "person",
+    "confidence": 0.521,
+    "category": "human",
+    "video_path": "event_person_20260310_153904.avi"
+  },
+  {
+    "id": 25,
+    "timestamp": "2026-03-10T15:40:00.174234",
+    "label": "person",
+    "confidence": 0.472,
+    "category": "human",
+    "video_path": "event_person_20260310_153904.avi"
+  },
+  {
+    "id": 26,
+    "timestamp": "2026-03-10T15:40:09.226852",
+    "label": "person",
+    "confidence": 0.532,
+    "category": "human",
+    "video_path": "event_person_20260310_153904.avi"
+  },
+  {
+    "id": 27,
+    "timestamp": "2026-03-10T15:40:17.415813",
+    "label": "person",
+    "confidence": 0.274,
+    "category": "human",
+    "video_path": "event_person_20260310_153904.avi"
+  },
+  {
+    "id": 28,
+    "timestamp": "2026-03-10T15:40:25.555592",
+    "label": "person",
+    "confidence": 0.357,
+    "category": "human",
+    "video_path": "event_person_20260310_154024.avi"
+  },
+  {
+    "id": 29,
+    "timestamp": "2026-03-10T15:40:33.564757",
+    "label": "person",
+    "confidence": 0.251,
+    "category": "human",
+    "video_path": "event_person_20260310_154024.avi"
+  },
+  {
+    "id": 30,
+    "timestamp": "2026-03-10T15:40:41.705761",
+    "label": "person",
+    "confidence": 0.421,
+    "category": "human",
+    "video_path": "event_person_20260310_154024.avi"
+  },
+  {
+    "id": 31,
+    "timestamp": "2026-03-10T15:44:20.762995",
+    "label": "person",
+    "confidence": 0.315,
+    "category": "human",
+    "video_path": "event_person_20260310_154420.avi"
+  },
+  {
+    "id": 32,
+    "timestamp": "2026-03-10T15:44:27.740719",
+    "label": "cow",
+    "confidence": 0.471,
+    "category": "animal",
+    "video_path": "event_cow_20260310_154427.avi"
+  },
+  {
+    "id": 33,
+    "timestamp": "2026-03-10T15:44:45.498837",
+    "label": "dog",
+    "confidence": 0.323,
+    "category": "animal",
+    "video_path": "event_dog_20260310_154445.avi"
+  },
+  {
+    "id": 34,
+    "timestamp": "2026-03-10T15:44:54.075119",
+    "label": "dog",
+    "confidence": 0.3,
+    "category": "animal",
+    "video_path": "event_dog_20260310_154445.avi"
+  },
+  {
+    "id": 35,
+    "timestamp": "2026-03-10T15:45:00.828606",
+    "label": "person",
+    "confidence": 0.325,
+    "category": "human",
+    "video_path": "event_dog_20260310_154445.avi"
+  },
+  {
+    "id": 36,
+    "timestamp": "2026-03-10T15:45:02.175602",
+    "label": "dog",
+    "confidence": 0.501,
+    "category": "animal",
+    "video_path": "event_dog_20260310_154445.avi"
+  },
+  {
+    "id": 37,
+    "timestamp": "2026-03-10T15:45:11.099748",
+    "label": "dog",
+    "confidence": 0.301,
+    "category": "animal",
+    "video_path": "event_dog_20260310_154445.avi"
+  },
+  {
+    "id": 38,
+    "timestamp": "2026-03-10T15:45:17.812482",
+    "label": "person",
+    "confidence": 0.334,
+    "category": "human",
+    "video_path": "event_dog_20260310_154445.avi"
+  },
+  {
+    "id": 39,
+    "timestamp": "2026-03-10T15:45:19.226065",
+    "label": "dog",
+    "confidence": 0.451,
+    "category": "animal",
+    "video_path": "event_dog_20260310_154445.avi"
+  },
+  {
+    "id": 40,
+    "timestamp": "2026-03-10T15:45:26.268229",
+    "label": "person",
+    "confidence": 0.262,
+    "category": "human",
+    "video_path": "event_dog_20260310_154445.avi"
+  },
+  {
+    "id": 41,
+    "timestamp": "2026-03-10T15:45:28.249173",
+    "label": "horse",
+    "confidence": 0.336,
+    "category": "animal",
+    "video_path": "event_dog_20260310_154445.avi"
+  },
+  {
+    "id": 42,
+    "timestamp": "2026-03-10T15:45:37.923471",
+    "label": "cat",
+    "confidence": 0.37,
+    "category": "animal",
+    "video_path": "event_dog_20260310_154445.avi"
+  },
+  {
+    "id": 43,
+    "timestamp": "2026-03-10T15:45:42.449262",
+    "label": "person",
+    "confidence": 0.311,
+    "category": "human",
+    "video_path": "event_dog_20260310_154445.avi"
+  },
+  {
+    "id": 44,
+    "timestamp": "2026-03-10T15:45:46.380276",
+    "label": "dog",
+    "confidence": 0.275,
+    "category": "animal",
+    "video_path": "event_dog_20260310_154445.avi"
+  },
+  {
+    "id": 45,
+    "timestamp": "2026-03-10T15:45:49.337575",
+    "label": "car",
+    "confidence": 0.254,
+    "category": "vehicle",
+    "video_path": "event_dog_20260310_154445.avi"
+  },
+  {
+    "id": 46,
+    "timestamp": "2026-03-10T15:45:57.373585",
+    "label": "person",
+    "confidence": 0.32,
+    "category": "human",
+    "video_path": "event_dog_20260310_154445.avi"
+  },
+  {
+    "id": 47,
+    "timestamp": "2026-03-10T15:45:57.944413",
+    "label": "dog",
+    "confidence": 0.526,
+    "category": "animal",
+    "video_path": "event_dog_20260310_154445.avi"
+  },
+  {
+    "id": 48,
+    "timestamp": "2026-03-10T15:46:12.031411",
+    "label": "dog",
+    "confidence": 0.32,
+    "category": "animal",
+    "video_path": "event_dog_20260310_154611.avi"
+  },
+  {
+    "id": 49,
+    "timestamp": "2026-03-10T15:46:12.432442",
+    "label": "car",
+    "confidence": 0.283,
+    "category": "vehicle",
+    "video_path": "event_dog_20260310_154611.avi"
+  },
+  {
+    "id": 50,
+    "timestamp": "2026-03-10T15:46:16.270486",
+    "label": "person",
+    "confidence": 0.381,
+    "category": "human",
+    "video_path": "event_dog_20260310_154611.avi"
+  },
+  {
+    "id": 51,
+    "timestamp": "2026-03-10T15:46:21.934410",
+    "label": "car",
+    "confidence": 0.56,
+    "category": "vehicle",
+    "video_path": "event_dog_20260310_154611.avi"
+  },
+  {
+    "id": 52,
+    "timestamp": "2026-03-10T15:46:22.878496",
+    "label": "dog",
+    "confidence": 0.334,
+    "category": "animal",
+    "video_path": "event_dog_20260310_154611.avi"
+  },
+  {
+    "id": 53,
+    "timestamp": "2026-03-10T15:46:24.938836",
+    "label": "person",
+    "confidence": 0.355,
+    "category": "human",
+    "video_path": "event_dog_20260310_154611.avi"
+  },
+  {
+    "id": 54,
+    "timestamp": "2026-03-10T15:46:30.429588",
+    "label": "car",
+    "confidence": 0.255,
+    "category": "vehicle",
+    "video_path": "event_dog_20260310_154611.avi"
+  },
+  {
+    "id": 55,
+    "timestamp": "2026-03-10T15:46:33.469117",
+    "label": "dog",
+    "confidence": 0.275,
+    "category": "animal",
+    "video_path": "event_dog_20260310_154611.avi"
+  },
+  {
+    "id": 56,
+    "timestamp": "2026-03-10T15:46:36.315229",
+    "label": "person",
+    "confidence": 0.434,
+    "category": "human",
+    "video_path": "event_dog_20260310_154611.avi"
+  },
+  {
+    "id": 57,
+    "timestamp": "2026-03-10T15:46:38.412262",
+    "label": "car",
+    "confidence": 0.443,
+    "category": "vehicle",
+    "video_path": "event_dog_20260310_154611.avi"
+  },
+  {
+    "id": 58,
+    "timestamp": "2026-03-10T15:46:44.498975",
+    "label": "car",
+    "confidence": 0.397,
+    "category": "vehicle",
+    "video_path": "event_dog_20260310_154611.avi"
+  },
+  {
+    "id": 59,
+    "timestamp": "2026-03-10T15:46:45.253992",
+    "label": "cow",
+    "confidence": 0.402,
+    "category": "animal",
+    "video_path": "event_dog_20260310_154611.avi"
+  },
+  {
+    "id": 60,
+    "timestamp": "2026-03-10T15:47:01.330701",
+    "label": "elephant",
+    "confidence": 0.722,
+    "category": "animal",
+    "video_path": "event_elephant_20260310_154701.avi"
+  },
+  {
+    "id": 61,
+    "timestamp": "2026-03-10T15:47:09.883208",
+    "label": "elephant",
+    "confidence": 0.336,
+    "category": "animal",
+    "video_path": "event_elephant_20260310_154701.avi"
+  },
+  {
+    "id": 62,
+    "timestamp": "2026-03-10T15:47:20.512713",
+    "label": "horse",
+    "confidence": 0.725,
+    "category": "animal",
+    "video_path": "event_horse_20260310_154720.avi"
+  },
+  {
+    "id": 63,
+    "timestamp": "2026-03-10T15:47:24.800280",
+    "label": "person",
+    "confidence": 0.381,
+    "category": "human",
+    "video_path": "event_person_20260310_154724.avi"
+  },
+  {
+    "id": 64,
+    "timestamp": "2026-03-10T15:47:31.077316",
+    "label": "elephant",
+    "confidence": 0.609,
+    "category": "animal",
+    "video_path": "event_person_20260310_154724.avi"
+  },
+  {
+    "id": 65,
+    "timestamp": "2026-03-10T15:47:32.821689",
+    "label": "person",
+    "confidence": 0.444,
+    "category": "human",
+    "video_path": "event_person_20260310_154724.avi"
+  },
+  {
+    "id": 66,
+    "timestamp": "2026-03-10T15:47:39.785075",
+    "label": "cow",
+    "confidence": 0.511,
+    "category": "animal",
+    "video_path": "event_person_20260310_154724.avi"
+  },
+  {
+    "id": 67,
+    "timestamp": "2026-03-10T15:47:48.164650",
+    "label": "horse",
+    "confidence": 0.431,
+    "category": "animal",
+    "video_path": "event_person_20260310_154724.avi"
+  },
+  {
+    "id": 68,
+    "timestamp": "2026-03-10T15:47:54.085642",
+    "label": "person",
+    "confidence": 0.301,
+    "category": "human",
+    "video_path": "event_person_20260310_154724.avi"
+  },
+  {
+    "id": 69,
+    "timestamp": "2026-03-10T15:47:56.297999",
+    "label": "cow",
+    "confidence": 0.374,
+    "category": "animal",
+    "video_path": "event_person_20260310_154724.avi"
+  },
+  {
+    "id": 70,
+    "timestamp": "2026-03-10T15:48:02.318580",
+    "label": "person",
+    "confidence": 0.377,
+    "category": "human",
+    "video_path": "event_person_20260310_154724.avi"
+  },
+  {
+    "id": 71,
+    "timestamp": "2026-03-10T15:48:04.915735",
+    "label": "cow",
+    "confidence": 0.296,
+    "category": "animal",
+    "video_path": "event_person_20260310_154724.avi"
+  },
+  {
+    "id": 72,
+    "timestamp": "2026-03-10T15:48:14.619628",
+    "label": "bird",
+    "confidence": 0.307,
+    "category": "animal",
+    "video_path": "event_bird_20260310_154814.avi"
+  },
+  {
+    "id": 73,
+    "timestamp": "2026-03-10T15:51:47.835212",
+    "label": "person",
+    "confidence": 0.279,
+    "category": "human",
+    "video_path": "event_person_20260310_155147.avi"
+  },
+  {
+    "id": 74,
+    "timestamp": "2026-03-10T15:52:08.062944",
+    "label": "person",
+    "confidence": 0.297,
+    "category": "human",
+    "video_path": "event_person_20260310_155208.avi"
+  },
+  {
+    "id": 75,
+    "timestamp": "2026-03-10T15:52:16.139218",
+    "label": "person",
+    "confidence": 0.527,
+    "category": "human",
+    "video_path": "event_person_20260310_155208.avi"
+  },
+  {
+    "id": 76,
+    "timestamp": "2026-03-10T15:53:24.503516",
+    "label": "person",
+    "confidence": 0.274,
+    "category": "human",
+    "video_path": "event_person_20260310_155324.avi"
+  },
+  {
+    "id": 77,
+    "timestamp": "2026-03-10T15:53:47.381613",
+    "label": "truck",
+    "confidence": 0.777,
+    "category": "vehicle",
+    "video_path": "event_truck_20260310_155347.avi"
+  },
+  {
+    "id": 78,
+    "timestamp": "2026-03-10T15:53:54.957199",
+    "label": "truck",
+    "confidence": 0.834,
+    "category": "vehicle",
+    "video_path": "event_truck_20260310_155347.avi"
+  },
+  {
+    "id": 79,
+    "timestamp": "2026-03-10T15:54:01.126797",
+    "label": "truck",
+    "confidence": 0.922,
+    "category": "vehicle",
+    "video_path": "event_truck_20260310_155347.avi"
+  },
+  {
+    "id": 80,
+    "timestamp": "2026-03-10T15:54:07.174107",
+    "label": "truck",
+    "confidence": 0.907,
+    "category": "vehicle",
+    "video_path": "event_truck_20260310_155347.avi"
+  },
+  {
+    "id": 81,
+    "timestamp": "2026-03-10T15:54:13.226510",
+    "label": "truck",
+    "confidence": 0.733,
+    "category": "vehicle",
+    "video_path": "event_truck_20260310_155347.avi"
+  },
+  {
+    "id": 82,
+    "timestamp": "2026-03-10T15:54:13.707201",
+    "label": "person",
+    "confidence": 0.254,
+    "category": "human",
+    "video_path": "event_truck_20260310_155347.avi"
+  },
+  {
+    "id": 83,
+    "timestamp": "2026-03-10T15:54:15.804971",
+    "label": "cat",
+    "confidence": 0.415,
+    "category": "animal",
+    "video_path": "event_truck_20260310_155347.avi"
+  },
+  {
+    "id": 84,
+    "timestamp": "2026-03-10T15:54:33.472295",
+    "label": "person",
+    "confidence": 0.362,
+    "category": "human",
+    "video_path": "event_person_20260310_155433.avi"
+  },
+  {
+    "id": 85,
+    "timestamp": "2026-03-10T15:54:35.106810",
+    "label": "bus",
+    "confidence": 0.311,
+    "category": "vehicle",
+    "video_path": "event_person_20260310_155433.avi"
+  },
+  {
+    "id": 86,
+    "timestamp": "2026-03-10T15:54:49.340230",
+    "label": "bus",
+    "confidence": 0.435,
+    "category": "vehicle",
+    "video_path": "event_bus_20260310_155449.avi"
+  },
+  {
+    "id": 87,
+    "timestamp": "2026-03-10T15:54:55.391728",
+    "label": "truck",
+    "confidence": 0.364,
+    "category": "vehicle",
+    "video_path": "event_bus_20260310_155449.avi"
+  },
+  {
+    "id": 88,
+    "timestamp": "2026-03-10T15:55:03.604703",
+    "label": "bicycle",
+    "confidence": 0.86,
+    "category": "vehicle",
+    "video_path": "event_bicycle_20260310_155503.avi"
+  },
+  {
+    "id": 89,
+    "timestamp": "2026-03-10T15:55:08.113533",
+    "label": "person",
+    "confidence": 0.619,
+    "category": "human",
+    "video_path": "event_bicycle_20260310_155503.avi"
+  },
+  {
+    "id": 90,
+    "timestamp": "2026-03-10T15:55:09.719626",
+    "label": "bicycle",
+    "confidence": 0.793,
+    "category": "vehicle",
+    "video_path": "event_bicycle_20260310_155503.avi"
+  },
+  {
+    "id": 91,
+    "timestamp": "2026-03-10T15:55:15.731082",
+    "label": "bicycle",
+    "confidence": 0.768,
+    "category": "vehicle",
+    "video_path": "event_bicycle_20260310_155503.avi"
+  },
+  {
+    "id": 92,
+    "timestamp": "2026-03-10T15:55:16.205545",
+    "label": "person",
+    "confidence": 0.495,
+    "category": "human",
+    "video_path": "event_bicycle_20260310_155503.avi"
+  },
+  {
+    "id": 93,
+    "timestamp": "2026-03-10T15:55:21.799214",
+    "label": "bicycle",
+    "confidence": 0.832,
+    "category": "vehicle",
+    "video_path": "event_bicycle_20260310_155503.avi"
+  },
+  {
+    "id": 94,
+    "timestamp": "2026-03-10T15:55:25.738043",
+    "label": "person",
+    "confidence": 0.521,
+    "category": "human",
+    "video_path": "event_bicycle_20260310_155503.avi"
+  },
+  {
+    "id": 95,
+    "timestamp": "2026-03-10T15:55:27.929689",
+    "label": "bicycle",
+    "confidence": 0.651,
+    "category": "vehicle",
+    "video_path": "event_bicycle_20260310_155503.avi"
+  },
+  {
+    "id": 96,
+    "timestamp": "2026-03-10T15:55:33.944743",
+    "label": "bicycle",
+    "confidence": 0.74,
+    "category": "vehicle",
+    "video_path": "event_bicycle_20260310_155503.avi"
+  },
+  {
+    "id": 97,
+    "timestamp": "2026-03-10T15:55:38.374387",
+    "label": "person",
+    "confidence": 0.561,
+    "category": "human",
+    "video_path": "event_bicycle_20260310_155503.avi"
+  },
+  {
+    "id": 98,
+    "timestamp": "2026-03-10T15:55:39.994304",
+    "label": "bicycle",
+    "confidence": 0.713,
+    "category": "vehicle",
+    "video_path": "event_bicycle_20260310_155503.avi"
+  },
+  {
+    "id": 99,
+    "timestamp": "2026-03-10T15:55:48.202664",
+    "label": "cat",
+    "confidence": 0.272,
+    "category": "animal",
+    "video_path": "event_bicycle_20260310_155503.avi"
+  },
+  {
+    "id": 100,
+    "timestamp": "2026-03-10T15:57:55.260550",
+    "label": "bus",
+    "confidence": 0.466,
+    "category": "vehicle",
+    "video_path": "event_bus_20260310_155755.avi"
+  },
+  {
+    "id": 101,
+    "timestamp": "2026-03-10T15:57:57.006759",
+    "label": "person",
+    "confidence": 0.682,
+    "category": "human",
+    "video_path": "event_bus_20260310_155755.avi"
+  },
+  {
+    "id": 102,
+    "timestamp": "2026-03-10T15:58:02.196650",
+    "label": "truck",
+    "confidence": 0.852,
+    "category": "vehicle",
+    "video_path": "event_bus_20260310_155755.avi"
+  },
+  {
+    "id": 103,
+    "timestamp": "2026-03-10T15:58:05.888783",
+    "label": "person",
+    "confidence": 0.853,
+    "category": "human",
+    "video_path": "event_bus_20260310_155755.avi"
+  },
+  {
+    "id": 104,
+    "timestamp": "2026-03-10T15:58:09.552420",
+    "label": "truck",
+    "confidence": 0.844,
+    "category": "vehicle",
+    "video_path": "event_bus_20260310_155755.avi"
+  },
+  {
+    "id": 105,
+    "timestamp": "2026-03-10T15:58:13.011638",
+    "label": "dog",
+    "confidence": 0.836,
+    "category": "animal",
+    "video_path": "event_bus_20260310_155755.avi"
+  },
+  {
+    "id": 106,
+    "timestamp": "2026-03-10T15:58:14.063068",
+    "label": "person",
+    "confidence": 0.852,
+    "category": "human",
+    "video_path": "event_bus_20260310_155755.avi"
+  },
+  {
+    "id": 107,
+    "timestamp": "2026-03-10T15:58:17.334351",
+    "label": "truck",
+    "confidence": 0.817,
+    "category": "vehicle",
+    "video_path": "event_bus_20260310_155755.avi"
+  }
+]

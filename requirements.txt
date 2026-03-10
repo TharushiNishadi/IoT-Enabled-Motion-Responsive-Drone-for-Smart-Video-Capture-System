@@ -1,0 +1,24 @@
+## requirements.txt
+## IoT-Enabled Motion-Responsive Drone — CIS6035
+## Install with: pip install -r requirements.txt
+
+# Core computer vision
+opencv-python>=4.8.0
+
+# AI object detection (downloads YOLOv8 nano model automatically)
+ultralytics>=8.0.0
+
+# Numerical operations
+numpy>=1.24.0
+
+# Web dashboard
+flask>=3.0.0
+
+# Optional: GPU acceleration (uncomment if CUDA available)
+# torch>=2.0.0+cu118  --index-url https://download.pytorch.org/whl/cu118
+
+# Optional: MQTT for real cloud upload
+# paho-mqtt>=1.6.1
+
+# Optional: Firebase integration
+# firebase-admin>=6.0.0
